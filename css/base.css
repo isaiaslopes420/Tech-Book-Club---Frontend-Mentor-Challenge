@@ -1,0 +1,104 @@
+*{
+    font-family: var(--font-family-base);
+}
+
+
+h1{
+    background: var(--text-gradient);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    font-size: var(--font-size-100-mobile);
+    line-height: 120%;
+    letter-spacing: -2px;
+}
+
+h2{
+    color: var(--color-neutral-900);
+    font-size: var(--font-size-200-mobile);
+    line-height: 130%;
+    letter-spacing: -2px;
+}
+
+h3{
+    font-size: var(--font-size-600);
+    line-height: 130%;
+    letter-spacing: -1px;
+    color: var(--color-neutral-900);
+}
+
+h4{
+    font-size: var(--font-size-200-mobile);
+    letter-spacing: -1px;
+    line-height: 130%   ;
+}
+
+p{
+    color: var(--color-neutral-700);
+    font-family: var(--font-family-paragraph);
+    line-height: 140%;
+    letter-spacing: -0.5px;
+    font-size: var(--font-size-500);
+}
+
+.bold{
+    font-weight: 600;
+}
+
+button{
+    letter-spacing: -1px;
+    font-size: var(--font-size-700);
+    color: var(--color-neutral-900);
+    gap: var(--spacing-500);
+    padding: var(--spacing-200) var(--spacing-250);
+    width: 100%;
+    border: 2px solid var(--color-neutral-900);
+    border-radius: var(--radius-8);
+    text-transform: uppercase;
+    background-color: var(--light-salmon-50);
+    cursor: pointer;
+    align-self: center;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.3s ease;
+    transform: scale(1);
+
+    &:hover{
+        transform: scale(1.01);
+    }
+
+    &:focus-visible{
+    transform:scale(1.05);
+    outline: 2px solid var(--color-neutral-900);
+    outline-offset: 3px;
+}
+
+}
+a{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: var(--spacing-075);
+}
+
+.dev-counter{
+    font-size: var(--font-size-600);
+    line-height: 120%;
+    letter-spacing: -1px;
+    color: var(--color-neutral-700);
+}
+
+.fa-star{
+    font-size: var(--font-size-700);
+    color: #FF9A60;
+}
+
+section, footer{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    padding: 0 var(--spacing-400);
+}
+

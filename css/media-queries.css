@@ -1,0 +1,248 @@
+@media screen and (min-width: 768px){
+
+    h2{
+        font-size: var(--font-size-200);
+    }
+
+    .hero{
+        h1{
+            padding: 0 35% 0 0;
+            font-size: var(--font-size-100);
+        }
+
+        button{
+            width: 100%;
+            align-self: flex-start;
+        }
+    }
+
+    .about-us{
+
+        .text-section{
+            
+            gap: var(--spacing-500);
+            
+            h2{
+                max-width: 700px;
+            }
+        }
+
+        h2{
+            padding: 0 var(--spacing-1000) 0 0;
+        }
+    }
+
+    .pricing{
+        grid-template-columns: repeat(2,1fr);
+        gap: 0;
+
+        #pricing__title{
+            
+            margin-bottom: var(--spacing-400);
+        }
+
+        .subscription-plans-card{
+            width: 80%;
+        }
+    }
+
+    .testimonial{
+        align-items: center;
+        
+
+        #testimonial__main{
+            text-align: center;
+            max-width: 90%;
+        }
+    }
+    
+    footer{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+
+        #footer__title{
+            max-width: 650px;
+        }
+
+        button{
+            border-radius: var(--radius-8);
+            border-width: 2px;
+            gap: var(--spacing-200);
+            padding: var(--spacing-300) var(--spacing-400);
+        }
+        
+        .footer-bottom{
+            padding: var(--spacing-100) var(--spacing-300) 0;
+            display: flex;
+            align-items: center;
+            flex-direction: row;
+            justify-content: space-between;
+        }
+    }
+}
+
+@media screen and (min-width: 1440px) and (hover: hover){
+
+        picture{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+            
+        picture > img{
+            align-self: center;
+        }
+    }
+
+
+    section{
+        padding: 0 var(--spacing-800);
+    }
+
+    #nav{
+        padding: var(--spacing-200) var(--spacing-800);
+    }
+
+    .hero{
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+
+        .left-side{
+
+            gap: var(--spacing-400);
+        }
+
+        p{
+            padding: 0 40% 0 0;
+        }
+
+        picture > img{
+            width: 90%;
+            margin-top: 0;
+        }
+
+    }
+
+    .features{
+        flex-direction: row-reverse;
+
+        .text-section{
+            gap: var(--spacing-500);
+
+            h2{
+                padding: 0 30% 0 0;
+                margin-bottom: var(--spacing-600);
+            }
+
+            p{
+                padding: 0 20% 0 0;
+            }
+
+        }
+
+        .img-section{
+            margin-top: 0;
+
+            img{
+                width: 80%;
+            }
+            
+        }
+    }
+
+    .about-us{
+        position: relative;
+        flex-direction: row;
+        align-items: center;
+        gap: var(--spacing-800);
+
+        #logos-tech{
+            display: block;
+            position: absolute;
+            top: 75%;
+            right: 47%;
+        }
+
+        p{
+            max-width: 850px;
+        }
+
+        picture > img{
+            margin-top: 0;
+            width: 80%;
+        }
+    }
+
+   .how-it-works{
+        flex-direction: column;
+        align-items: center;
+        
+        #how-it-works__title{
+            max-width: 550px;
+            align-self: center;
+            text-align: center;
+            margin-bottom: var(--spacing-1000);
+        }
+
+        .steps{
+            gap: var(--spacing-800);
+            flex-direction: row;
+ 
+            .step-item{
+                gap: var(--spacing-300);
+
+                h3{
+                    padding: 0 30% 0 0;
+                }
+
+                .step-item-images{
+                    display: flex;
+                    align-items: center;
+                    justify-content: space-between;
+
+                    img{
+                        width: 36px;
+                        height: auto;
+                    }
+
+                    .pattern-arrow{
+                        display: block;
+                        width: 100px;
+                        height: auto;
+                    }
+                }
+            }
+        }
+    }    
+
+    .pricing{
+
+        grid-template-columns: repeat(3,1fr);
+
+        #pricing__title{
+            text-align: center;
+        }
+    }
+
+    footer{
+            button{
+                padding: var(--spacing-300) var(--spacing-800);
+                background-image: linear-gradient(to right, var(--cor-1), var(--cor-2));
+                
+                &:hover{
+                    --cor-1: var(--color-neutral-700);
+                    --cor-2: var(--color-neutral-900);
+                }
+
+                &:focus-visible{
+
+                    outline-color: var(--color-white);
+                    outline-offset: 5px;
+                }
+            }
+    
+        }
+}
