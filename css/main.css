@@ -23,8 +23,12 @@ header{
         h1{
             margin-top: var(--spacing-250);
         }
-        
 
+        a > img{
+            width: 20px;
+            height: auto;
+        }
+        
         .clients{
             display: flex;
             align-items: center;
@@ -41,11 +45,6 @@ header{
                 width: 110px;
                 height: auto;
             }
-        }
-
-        button > img{
-            width: 20px;
-            height: auto;
         }
     }
 

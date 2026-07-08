@@ -45,7 +45,7 @@ p{
     font-weight: 600;
 }
 
-button{
+button, .membership-btn{
     letter-spacing: -1px;
     font-size: var(--font-size-700);
     color: var(--color-neutral-900);
@@ -73,14 +73,7 @@ button{
     transform:scale(1.05);
     outline: 2px solid var(--color-neutral-900);
     outline-offset: 3px;
-}
-
-}
-a{
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        gap: var(--spacing-075);
+    }
 }
 
 .dev-counter{

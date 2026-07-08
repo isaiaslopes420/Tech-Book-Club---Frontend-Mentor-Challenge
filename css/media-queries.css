@@ -10,9 +10,15 @@
             font-size: var(--font-size-100);
         }
 
-        button{
+        a{
             width: 100%;
             align-self: flex-start;
+        }
+
+            .membership-btn{
+                gap: var(--spacing-100);
+                width: 40%;
+                font-size: var(--font-size-700);
         }
     }
 
@@ -66,11 +72,12 @@
             max-width: 650px;
         }
 
-        button{
+        .membership-btn{
+            max-width: 40%;
             border-radius: var(--radius-8);
             border-width: 2px;
             gap: var(--spacing-200);
-            padding: var(--spacing-300) var(--spacing-400);
+            padding: var(--spacing-200) var(--spacing-400);
         }
         
         .footer-bottom{
@@ -117,6 +124,12 @@
 
         p{
             padding: 0 40% 0 0;
+        }
+
+        .membership-btn{
+            gap: var(--spacing-200);
+            width: 35%;
+            font-size: var(--font-size-700);
         }
 
         picture > img{
@@ -228,7 +241,9 @@
     }
 
     footer{
-            button{
+
+            .membership-btn{
+                max-width: 30%;
                 padding: var(--spacing-300) var(--spacing-800);
                 background-image: linear-gradient(to right, var(--cor-1), var(--cor-2));
                 
